@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lale Hair Studio | Kuaför ve Saç Tasarım Salonu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f0;--surf:#fffdfa;--tx:#2e1824;--mut:#6f5a63;--line:#e8dccf;--acc:#a8465a;--accx:#fff;--pl:#3a1d2c;--plt:#f7ece4;--plm:#cdb3b8;--ch:#e3c6a5;--bl:#efc9c6;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1017;--surf:#271720;--tx:#f6ece4;--mut:#bfa8b0;--line:#3d2a35;--acc:#e5909c;--accx:#2a1019;--pl:#2f1824}}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.7 Jost,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surf);z-index:50}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;margin:0;line-height:1.05}
+h1{font-weight:700;font-size:clamp(44px,7vw,88px);letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--acc)}
+h2{font-weight:700;font-size:clamp(34px,5vw,56px);margin-bottom:14px}
+h3{font-weight:700;font-size:25px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}
+.sec{padding:84px 0}
+.lead{color:var(--mut);max-width:540px;margin:0 0 38px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:var(--accx);font:600 16px Jost,sans-serif;padding:15px 28px;border-radius:999px;border:0;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:transparent;color:var(--tx);border:1.5px solid var(--tx)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--surf) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd .w{display:flex;align-items:center;gap:20px;height:70px}
+.logo{font:700 27px 'Cormorant Garamond',serif;text-decoration:none;margin-right:auto}
+.logo span{font-style:italic;font-weight:500;color:var(--acc)}
+.nv{display:flex;gap:26px}
+.nv a{text-decoration:none;font-weight:500;color:var(--mut)}
+.nv a:hover{color:var(--tx)}
+.bgr{display:none;width:44px;height:44px;border:1.5px solid var(--line);border-radius:50%;background:none;color:var(--tx);place-items:center;font-size:20px;cursor:pointer}
+.hero{padding:50px 0 80px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero p.l{font-size:18px;color:var(--mut);max-width:480px;margin:24px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.st{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:var(--mut);margin-bottom:22px}
+.st:before{content:"";width:9px;height:9px;border-radius:50%;background:#3aa65b}
+.st.c:before{background:#c0453a}
+.art{position:relative;height:520px}
+.ar{position:absolute;border-radius:999px 999px 0 0;display:grid;place-items:center}
+.ar svg{width:64px;height:64px}
+.a1{left:0;bottom:0;width:54%;height:86%;background:linear-gradient(170deg,var(--bl),var(--ch));color:var(--pl)}
+.a2{right:0;top:0;width:42%;height:62%;background:linear-gradient(180deg,#5a2d44,var(--pl));color:var(--ch)}
+.a3{right:4%;bottom:0;width:36%;height:30%;border-radius:999px 999px 0 0;background:var(--acc);opacity:.92}
+.bd{position:absolute;left:-6px;top:14%;width:132px;height:132px;border-radius:50%;background:var(--surf);box-shadow:0 8px 30px rgba(58,29,44,.18);display:grid;place-items:center;text-decoration:none}
+.bd svg.r{position:absolute;inset:0;width:100%;height:100%;animation:sp 18s linear infinite}
+.bd text{font:500 11px Jost,sans-serif;fill:var(--tx);letter-spacing:.08em}
+.bd i{width:26px;height:26px;color:var(--acc)}
+@keyframes sp{to{transform:rotate(360deg)}}
+.mq{background:var(--pl);color:var(--plt);overflow:hidden;padding:16px 0;border-block:1px solid var(--line)}
+.mt{display:flex;gap:44px;width:max-content;animation:mq 30s linear infinite;font:italic 500 26px 'Cormorant Garamond',serif}
+.mt span:before{content:"✦";font-style:normal;font-size:14px;color:var(--ch);margin-right:44px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mt,.bd svg.r{animation:none}html{scroll-behavior:auto}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tab{font:500 15px Jost,sans-serif;padding:11px 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--surf);color:var(--tx);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--pl);color:var(--plt);border-color:var(--pl)}
+.pl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.pl li{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pl b{display:block;font:700 22px 'Cormorant Garamond',serif}
+.pl small{color:var(--mut);font-size:14px}
+.pl em{font:700 24px 'Cormorant Garamond',serif;font-style:normal;color:var(--acc);white-space:nowrap}
+.g3{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:26px;padding:28px}
+.card p{margin:8px 0 0;color:var(--mut);font-size:15px}
+.ic{width:46px;height:46px;border-radius:50%;background:var(--bl);color:var(--pl);display:grid;place-items:center;margin-bottom:16px}
+.ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dk{background:var(--pl);color:var(--plt)}
+.dk .lead{color:var(--plm)}
+.dk h2 em{color:var(--ch)}
+.pk{border-radius:26px;padding:30px;border:1px solid rgba(255,255,255,.2);display:flex;flex-direction:column;gap:6px}
+.pk.hot{background:var(--ch);color:#2e1824;border-color:var(--ch)}
+.pk .pr{font:700 44px 'Cormorant Garamond',serif;margin:8px 0}
+.pk ul{padding-left:18px;margin:6px 0 0}
+.pk li{margin-bottom:4px}
+.av{width:100%;aspect-ratio:1/1.1;border-radius:999px 999px 18px 18px;display:grid;place-items:center;font:italic 700 64px 'Cormorant Garamond',serif;color:var(--pl);margin-bottom:16px}
+.stars{color:var(--acc);letter-spacing:3px}
+details{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:4px 22px;margin-bottom:10px;max-width:780px}
+summary{cursor:pointer;font-weight:600;padding:15px 0}
+details p{margin:0 0 16px;color:var(--mut)}
+.bk{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start}
+.bub{background:#dcf8c6;color:#1b2b1a;border-radius:18px 18px 4px 18px;padding:16px 18px;white-space:pre-wrap;font-size:15px;line-height:1.55;max-width:380px;margin-left:auto;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+form{background:var(--surf);border:1px solid var(--line);border-radius:30px;padding:clamp(22px,4vw,38px)}
+.gl{font-weight:600;margin:22px 0 10px}
+.gl:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 15px Jost,sans-serif;padding:10px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--tx);cursor:pointer}
+.chip:hover{border-color:var(--acc)}
+.chip[aria-pressed="true"]{background:var(--pl);color:var(--plt);border-color:var(--pl)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:8px}
+.days .chip{display:grid;justify-items:center;border-radius:18px;padding:8px 4px;line-height:1.25}
+.days b{font:700 24px 'Cormorant Garamond',serif}
+.days small{font-size:12px}
+.hint{margin:0;color:var(--mut);font-size:15px}
+input,select,textarea{width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--tx);font:16px Jost,sans-serif}
+.sm{margin:22px 0 14px;padding:14px 16px;border-radius:14px;background:var(--bg);font-weight:500}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.hr{list-style:none;padding:0;margin:14px 0 0}
+.hr li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.15);color:var(--plm)}
+.hr li.t{color:var(--plt);font-weight:600}
+footer{text-align:center;color:var(--mut);padding:30px 22px 100px;font-size:14px}
+.fab{display:none;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:45}
+.fab svg{width:32px;height:32px;fill:#fff}
+@media(max-width:900px){
+.nv{display:none;position:absolute;left:0;right:0;top:100%;background:var(--surf);flex-direction:column;gap:0;padding:6px 22px 14px;border-bottom:1px solid var(--line)}
+.nv.o{display:flex}.nv a{padding:13px 0;border-bottom:1px solid var(--line)}
+.bgr{display:grid}.hd .btn{display:none}.fab{display:grid}
+.hero .w,.bk,.ct{grid-template-columns:1fr}
+.art{height:400px}.bd{width:112px;height:112px}
+.g3{grid-template-columns:1fr}.pl{grid-template-columns:1fr}
+.sec{padding:58px 0}.hero{padding:30px 0 56px}.bub{margin-left:0}}
+@media(max-width:480px){.cta .btn{width:100%}.art{height:340px}}
+</style>
+</head>
+<body>
+<header class="hd"><div class="w">
+  <a class="logo" href="#">Lale <span>Hair Studio</span></a>
+  <nav class="nv" id="nv"><a href="#hizmetler">Hizmetler</a><a href="#paketler">Paketler</a><a href="#ekip">Ekip</a><a href="#yorumlar">Yorumlar</a><a href="#sss">Sık sorulanlar</a><a href="#iletisim">İletişim</a></nav>
+  <a class="btn" href="#randevu">Randevu al</a>
+  <button class="bgr" id="bg" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+</div></header>
+
+<main>
+<section class="hero"><div class="w">
+  <div>
+    <div class="st" id="st">Açık mı kontrol ediliyor</div>
+    <h1>Saçın için <em>doğru</em> el, doğru renk, doğru an.</h1>
+    <p class="l">Kesimden gelin başına, renkten keratin bakıma kadar her işlemi önce seni dinleyerek başlıyoruz. Randevunu bir dakikada WhatsApp’tan ayarla.</p>
+    <div class="cta"><a class="btn" href="#randevu">Randevu al</a><a class="btn o" href="#hizmetler">Fiyatlara göz at</a></div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <div class="ar a1"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="16" cy="48" r="8"/><circle cx="48" cy="48" r="8"/><path d="M21 42L50 8M43 42L14 8"/></svg></div>
+    <div class="ar a2"><svg viewBox="0 0 64 64" fill="currentColor"><path d="M32 6C34 22 42 30 58 32C42 34 34 42 32 58C30 42 22 34 6 32C22 30 30 22 32 6Z"/></svg></div>
+    <div class="ar a3"></div>
+    <a class="bd" href="#randevu" tabindex="-1">
+      <svg class="r" viewBox="0 0 132 132"><defs><path id="cp" d="M66 66m-48 0a48 48 0 1 1 96 0a48 48 0 1 1-96 0"/></defs><text><textPath href="#cp">randevu için dokun · whatsapp’tan yaz · </textPath></text></svg>
+      <i><svg viewBox="0 0 64 64" fill="currentColor"><path d="M32 6C34 22 42 30 58 32C42 34 34 42 32 58C30 42 22 34 6 32C22 30 30 22 32 6Z"/></svg></i>
+    </a>
+  </div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div class="mt" id="mt"></div></div>
+
+<section class="sec" id="hizmetler"><div class="w">
+  <h2>Hizmetler ve <em>fiyatlar</em></h2>
+  <p class="lead">Başlangıç fiyatlarıdır. Saç uzunluğu ve yoğunluğuna göre kesin fiyatı koltukta birlikte belirliyoruz.</p>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <ul class="pl" id="pl"></ul>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <h2>Neden <em>Lale</em>?</h2>
+  <p class="lead">&nbsp;</p>
+  <div class="g3">
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.600 7.100L3 21l1.900-6.400A8 8 0 1 1 21 12z"/></svg></div><h3>Önce dinleriz</h3><p>Her işlemden önce 10 dakikalık görüşme yapar, saç yapını ve beklentini birlikte netleştiririz.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.400 5.600L20 9l-4.200 3.800L17 19l-5-3-5 3 1.200-6.200L4 9l5.600-.4z"/></svg></div><h3>Profesyonel ürünler</h3><p>Boya, bakım ve şekillendirmede salon kalitesinde ürünler kullanır, sana uygun olanı seçeriz.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Saatine sadakat</h3><p>Randevulu müşterimizi bekletmeyiz. Süre uzayacaksa işlem başlamadan önce söyleriz.</p></div>
+  </div>
+</div></section>
+
+<section class="sec dk" id="paketler"><div class="w">
+  <h2>Paketler, <em>tek randevuda</em></h2>
+  <p class="lead">Birkaç işlemi bir arada yaptırmak isteyenler için hazırladığımız paketler.</p>
+  <div class="g3">
+    <div class="pk"><h3>Yenilen</h3><div class="pr">1.450 ₺</div><ul><li>Saç kesimi ve fön</li><li>Onarıcı maske</li></ul></div>
+    <div class="pk hot"><h3>Işılda</h3><div class="pr">3.990 ₺</div><ul><li>Komple boya</li><li>Saç botoksu</li><li>Fön</li></ul></div>
+    <div class="pk"><h3>Gelin</h3><div class="pr">5.500 ₺</div><ul><li>Deneme seansı</li><li>Gelin başı</li><li>Düğün günü bakım</li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec" id="ekip"><div class="w">
+  <h2>Ekibimiz</h2>
+  <p class="lead">Randevu alırken uzman seçebilirsin, fark etmiyorsa boş bırak.</p>
+  <div class="g3" id="ms"></div>
+</div></section>
+
+<section class="sec" id="yorumlar" style="padding-top:0"><div class="w">
+  <h2>Müşterilerimiz <em>anlatıyor</em></h2>
+  <p class="lead">&nbsp;</p>
+  <div class="g3">
+    <div class="card"><div class="stars">★★★★★</div><p>Balyajı bu kadar doğal yapan başka yer bulamadım. Sarı tonum tam istediğim gibi çıktı.</p><p><b>Zeynep A.</b></p></div>
+    <div class="card"><div class="stars">★★★★★</div><p>Gelin başım için deneme yaptık, düğün günü hiç stres yaşamadım. Saçım akşama kadar bozulmadı.</p><p><b>Merve K.</b></p></div>
+    <div class="card"><div class="stars">★★★★★</div><p>Randevu saatinde içeri girdim, beklemedim. Keratin bakımdan sonra saçım hâlâ pırıl pırıl.</p><p><b>Selin T.</b></p></div>
+  </div>
+</div></section>
+
+<section class="sec dk" id="randevu"><div class="w bk">
+  <div>
+    <h2>Randevunu <em>oluştur</em></h2>
+    <p class="lead">Seçimlerini yap, aşağıdaki mesaj WhatsApp’ta hazır gelsin. Gönder’e basman yeterli.</p>
+    <div class="bub" id="bub"></div>
+  </div>
+  <form id="f" style="color:var(--tx)">
+    <div class="gl">Hizmet</div><select id="s"></select>
+    <div class="gl">Uzman</div><div class="chips" id="cm"></div>
+    <div class="gl">Gün</div><div class="days" id="cd"></div>
+    <div class="gl">Saat</div><div class="chips" id="ct"></div>
+    <div class="gl">Adın soyadın</div><input id="n" autocomplete="name" placeholder="Örn. Ayşe Yılmaz">
+    <div class="gl">Notun (isteğe bağlı)</div><textarea id="note" rows="2" placeholder="Örn. Saçım omuz hizasında, renk değiştirmek istiyorum"></textarea>
+    <div class="sm" id="sm"></div>
+    <button class="btn" id="go" type="submit" style="width:100%" disabled>WhatsApp’ta randevu iste</button>
+  </form>
+</div></section>
+
+<section class="sec" id="sss"><div class="w">
+  <h2>Sık <em>sorulanlar</em></h2>
+  <p class="lead">&nbsp;</p>
+  <details><summary>Randevusuz gelebilir miyim?</summary><p>Boş koltuk varsa elbette. Randevulu müşterilere öncelik verdiğimiz için beklememen adına önce mesaj atmanı öneririz.</p></details>
+  <details><summary>Boya işlemi ne kadar sürer?</summary><p>Dip boya yaklaşık 1,5 saat, balyaj ve röfle saç yapına göre 3-5 saat sürebilir. Randevu mesajında hangi işlemi istediğini yazman yeterli, süreyi sana bildiririz.</p></details>
+  <details><summary>Randevumu nasıl iptal ederim?</summary><p>Randevu mesajını attığın WhatsApp konuşmasına yazman yeterli. En az 3 saat önce haber vermeni rica ederiz.</p></details>
+  <details><summary>Ödemeyi nasıl yapabilirim?</summary><p>Nakit ve kredi kartı ile ödeme alıyoruz.</p></details>
+</div></section>
+
+<section class="sec dk" id="iletisim"><div class="w ct">
+  <div class="card" style="background:transparent;border-color:rgba(255,255,255,.2)">
+    <h3>Çalışma saatleri</h3><ul class="hr" id="hr"></ul>
+  </div>
+  <div class="card" style="background:transparent;border-color:rgba(255,255,255,.2)">
+    <h3>Bize ulaş</h3>
+    <p style="color:var(--plm)">Cumhuriyet Mah. Atatürk Cad. No: 41</p>
+    <p style="color:var(--plm)">Telefon: <a id="tel" href="#"></a></p>
+    <div class="cta" style="margin-top:22px"><a class="btn wl" href="#" target="_blank" rel="noopener">WhatsApp’tan yaz</a><a class="btn o" style="color:var(--plt);border-color:var(--plt)" href="https://www.google.com/maps/search/?api=1&query=Lale+Hair+Studio" target="_blank" rel="noopener">Yol tarifi al</a></div>
+  </div>
+</div></section>
+</main>
+
+<footer>© Lale Hair Studio. Tüm hakları saklıdır.</footer>
+<a class="fab wl" href="#" target="_blank" rel="noopener" aria-label="WhatsApp ile yaz"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.6c0 2.3.6 4.4 1.7 6.3L3 29l7.3-1.9a12.600 12.600 0 0 0 5.700 1.400c7 0 12.600-5.600 12.600-12.600S23 3 16 3zm0 23c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.300 1.100 1.100-4.200-.3-.4A10.400 10.400 0 1 1 16 26zm5.700-7.800c-.3-.2-1.800-.9-2.100-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.500 8.500 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700c0 1.600 1.200 3.200 1.300 3.400s2.300 3.500 5.600 4.900c2 .9 2.800.9 3.800.8.600-.1 1.800-.7 2-1.500s.3-1.300.2-1.400-.3-.2-.6-.4z"/></svg></a>
+
+<script>
+// Salonun WhatsApp numarasını ülke koduyla, başında + veya 0 olmadan yazın. Telefon ve WhatsApp bağlantıları buradan otomatik oluşur.
+const WA = "905000000000";
+// Kategoriler: [kategori adı, [[hizmet, açıklama, fiyat], ...]]
+const CATS = [
+ ["Kesim ve fön",[["Kadın saç kesimi","Yıkama ve fön dahil","600"],["Fön","Düz ya da dalgalı","350"],["Maşa ve dalga","Günlük şekillendirme","450"],["Erkek saç kesimi","Yıkama dahil","350"],["Sakal tasarımı","Ustura çizgi","200"],["Çocuk kesimi","12 yaş altı","300"]]],
+ ["Renk",[["Dip boya","Kök kapatma","1.100"],["Komple boya","Boya boyu uzunluğa göre","1.800"],["Röfle","Folyo ile açma ve ton","2.500"],["Balyaj","El boyaması geçiş","3.200"],["Ombre","Doğal açılan uçlar","3.000"],["Ton düzeltme","Sarılık ve turunculuk giderme","900"]]],
+ ["Bakım",[["Keratin bakım","Elektriklenme ve kabarma kontrolü","2.800"],["Saç botoksu","Yoğun nem ve parlaklık","2.400"],["Saç derisi bakımı","Peeling ve masaj","1.000"],["Onarıcı maske","Yıpranmış saçlar için","650"]]],
+ ["Özel gün",[["Gelin başı","Deneme dahil, salonda","4.500"],["Topuz ve toplama","Nişan, kına, mezuniyet","1.500"],["Abiye saç","Dalga, örgü, yarım toplama","1.200"],["Deneme seansı","Önceden prova","1.500"]]]
+];
+// Uzmanlar: [isim, unvan, uzmanlık]
+const MS = [["Ayşe","Salon sahibi, 12 yıl","Renk ve balyaj"],["Elif","Kıdemli stilist, 9 yıl","Gelin başı ve topuz"],["Burak","Stilist, 6 yıl","Erkek kesim ve sakal"]];
+// Haftanın günleri: Pazar=0. [açılış, kapanış] veya null (kapalı)
+const OPEN = [null,[9,20],[9,20],[9,20],[9,20],[9,20],[9,20]];
+const DAYS = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+const MON = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const $ = id => document.getElementById(id);
+const pad = n => String(n).padStart(2, "0");
+const iso = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+const add = n => { const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate() + n); return d; };
+const parse = s => new Date(s + "T00:00:00");
+const S = { ma: "Fark etmez", d: "", t: "" };
+
+// Hizmet listesi, sekmeler, kayan yazı, ekip
+let cat = 0;
+function tabs() {
+  $("tabs").innerHTML = CATS.map((c, i) => `<button type="button" class="tab" role="tab" data-i="${i}" aria-selected="${i === cat}">${c[0]}</button>`).join("");
+  $("pl").innerHTML = CATS[cat][1].map(s => `<li><div><b>${s[0]}</b><small>${s[1]}</small></div><em>${s[2]} ₺</em></li>`).join("");
+}
+$("tabs").onclick = e => { const b = e.target.closest(".tab"); if (b) { cat = +b.dataset.i; tabs(); } };
+tabs();
+const names = CATS.flatMap(c => c[1].map(s => s[0]));
+$("mt").innerHTML = [...names, ...names].map(n => `<span>${n}</span>`).join("");
+$("s").innerHTML = '<option value="">Hizmet seç</option>' + CATS.map(c => `<optgroup label="${c[0]}">` + c[1].map(s => `<option>${s[0]}</option>`).join("") + "</optgroup>").join("");
+const cols = ["linear-gradient(160deg,#efc9c6,#e3c6a5)", "linear-gradient(160deg,#e3c6a5,#d9a6a0)", "linear-gradient(160deg,#d9b7c4,#efc9c6)"];
+$("ms").innerHTML = MS.map((m, i) => `<div class="card"><div class="av" style="background:${cols[i]}">${m[0][0]}</div><h3>${m[0]}</h3><p><b>${m[1]}</b></p><p>${m[2]}</p></div>`).join("");
+
+// Randevu
+function slots(d) {
+  const o = OPEN[d.getDay()]; if (!o) return [];
+  const r = [], lim = Date.now() + 30 * 60000;
+  for (let m = o[0] * 60; m < o[1] * 60; m += 30) {
+    const x = new Date(d); x.setMinutes(m);
+    if (x.getTime() > lim) r.push(pad(Math.floor(m / 60)) + ":" + pad(m % 60));
+  }
+  return r;
+}
+const chip = (a, v, l, on) => `<button type="button" class="chip" data-${a}="${v}" aria-pressed="${on}">${l}</button>`;
+function msg() {
+  const d = S.d ? parse(S.d) : null, nm = $("n").value.trim(), nt = $("note").value.trim();
+  let m = `Merhaba, randevu almak istiyorum.\n\nAd soyad: ${nm || "…"}\nHizmet: ${$("s").value || "…"}\nUzman: ${S.ma}\nTarih: ${d ? DAYS[d.getDay()] + ", " + pad(d.getDate()) + "." + pad(d.getMonth() + 1) + "." + d.getFullYear() : "…"}\nSaat: ${S.t || "…"}`;
+  if (nt) m += `\nNot: ${nt}`;
+  return m + "\n\nMüsaitse onaylar mısınız? Teşekkürler.";
+}
+function R() {
+  $("cm").innerHTML = ["Fark etmez", ...MS.map(m => m[0])].map(m => chip("m", m, m, S.ma === m)).join("");
+  let h = "";
+  for (let i = 0; i < 12; i++) {
+    const d = add(i); if (!slots(d).length) continue;
+    const v = iso(d), nm = i === 0 ? "Bugün" : i === 1 ? "Yarın" : DAYS[d.getDay()].slice(0, 3);
+    h += `<button type="button" class="chip" data-d="${v}" aria-pressed="${S.d === v}"><small>${nm}</small><b>${d.getDate()}</b><small>${MON[d.getMonth()].slice(0, 3)}</small></button>`;
+  }
+  $("cd").innerHTML = h;
+  const s = S.d ? slots(parse(S.d)) : [];
+  if (!s.includes(S.t)) S.t = "";
+  $("ct").innerHTML = S.d ? s.map(t => chip("t", t, t, S.t === t)).join("") : '<p class="hint">Önce bir gün seç.</p>';
+  const d = S.d ? parse(S.d) : null;
+  $("sm").textContent = [$("s").value, d && DAYS[d.getDay()] + " " + d.getDate() + " " + MON[d.getMonth()], S.t].filter(Boolean).join(" · ") || "Henüz seçim yapmadın.";
+  $("bub").textContent = msg();
+  $("go").disabled = !($("s").value && S.d && S.t && $("n").value.trim());
+}
+$("f").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  const D = b.dataset;
+  if (D.m) S.ma = D.m; if (D.d) S.d = D.d; if (D.t) S.t = D.t;
+  R();
+});
+["s", "n", "note"].forEach(id => $(id).addEventListener("input", R));
+$("f").onsubmit = e => { e.preventDefault(); window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(msg()), "_blank"); };
+
+// Açık/kapalı durumu, saatler, iletişim
+(function () {
+  const n = new Date(), o = OPEN[n.getDay()], h = n.getHours() + n.getMinutes() / 60, st = $("st");
+  if (o && h >= o[0] && h < o[1]) st.textContent = "Şu an açığız, kapanış saati " + o[1] + ":00";
+  else { st.textContent = "Şu an kapalıyız"; st.classList.add("c"); }
+  $("hr").innerHTML = [1, 2, 3, 4, 5, 6, 0].map(g => `<li class="${g === n.getDay() ? "t" : ""}"><span>${DAYS[g]}</span><span>${OPEN[g] ? OPEN[g][0] + ":00 – " + OPEN[g][1] + ":00" : "Kapalı"}</span></li>`).join("");
+  const tel = $("tel");
+  tel.href = "tel:+" + WA;
+  tel.textContent = "0" + WA.slice(2, 5) + " " + WA.slice(5, 8) + " " + WA.slice(8, 10) + " " + WA.slice(10);
+  document.querySelectorAll(".wl").forEach(a => a.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent("Merhaba, bilgi almak istiyorum."));
+})();
+
+// Mobil menü
+$("bg").onclick = () => { const o = $("nv").classList.toggle("o"); $("bg").setAttribute("aria-expanded", o); };
+$("nv").onclick = e => { if (e.target.tagName === "A") { $("nv").classList.remove("o"); $("bg").setAttribute("aria-expanded", "false"); } };
+R();
+</script>
+</body>
+</html>
